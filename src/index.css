@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 88px;
+}
+
+body {
+  @apply bg-carbon-950 text-mist-100 font-body antialiased;
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4 {
+  @apply font-display tracking-tight;
+}
+
+::selection {
+  background: #4c6fff;
+  color: #0a0c10;
+}
+
+:focus-visible {
+  outline: 2px solid #6ee7c7;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.section-label {
+  @apply font-mono text-xs uppercase tracking-[0.2em] text-mist-500;
+}
+
+.duality-rule {
+  @apply h-px w-16 bg-duality-gradient;
+}
